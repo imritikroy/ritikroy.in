@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ritik Roy | Personal Website</title>
+  <meta name="description" content="Welcome to Ritik Roy's personal website.">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:Arial,Helvetica,sans-serif;
+      background:#07070a;color:#f5f5f7;line-height:1.6;
+    }
+    a{text-decoration:none;color:inherit}
+    .nav{
+      position:fixed;top:0;left:0;right:0;z-index:10;
+      display:flex;justify-content:space-between;align-items:center;
+      padding:18px 7%;background:rgba(7,7,10,.72);
+      backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)
+    }
+    .logo{font-weight:800;letter-spacing:2px}
+    .nav a{font-size:14px;color:#c9c9cf;margin-left:22px}
+    .nav a:hover{color:white}
+    .hero{
+      min-height:100vh;display:grid;place-items:center;
+      padding:110px 7% 70px;
+      background:
+        radial-gradient(circle at 80% 20%,rgba(118,74,255,.25),transparent 32%),
+        radial-gradient(circle at 15% 75%,rgba(0,190,255,.13),transparent 28%);
+    }
+    .hero-inner{max-width:1100px;width:100%;display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}
+    .eyebrow{color:#aaa;font-size:14px;letter-spacing:3px;text-transform:uppercase;margin-bottom:14px}
+    h1{font-size:clamp(48px,8vw,92px);line-height:.95;letter-spacing:-4px}
+    h1 span{color:#9b7cff}
+    .tagline{font-size:20px;color:#c7c7ce;margin:25px 0 30px;max-width:620px}
+    .buttons{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:13px 20px;border-radius:999px;border:1px solid #303038;background:#fff;color:#08080a;font-weight:700}
+    .btn.alt{background:transparent;color:white;border-color:#44444e}
+    .photo-wrap{position:relative;display:flex;justify-content:center}
+    .photo-wrap:before{content:"";position:absolute;width:85%;height:85%;border-radius:40px;background:#8b6cff;filter:blur(70px);opacity:.22}
+    .hero-photo{position:relative;width:min(390px,90%);aspect-ratio:4/5;object-fit:cover;border-radius:34px;border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 80px rgba(0,0,0,.55)}
+    section{padding:90px 7%;max-width:1200px;margin:auto}
+    .section-title{font-size:38px;margin-bottom:12px}
+    .section-sub{color:#9d9da7;margin-bottom:35px}
+    .about-card{padding:30px;border:1px solid #24242b;background:#101014;border-radius:24px;color:#cfcfd5}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .gallery img{width:100%;height:360px;object-fit:cover;border-radius:20px;border:1px solid #24242b;transition:.25s}
+    .gallery img:hover{transform:translateY(-5px);border-color:#6c57c9}
+    .social{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:30px;border:1px solid #24242b;border-radius:24px;background:#101014}
+    .insta{display:inline-flex;align-items:center;gap:10px;padding:13px 18px;border-radius:999px;background:#fff;color:#08080a;font-weight:700}
+    footer{text-align:center;padding:35px 20px;color:#777;font-size:13px;border-top:1px solid #19191f}
+    @media(max-width:800px){
+      .nav{padding:16px 5%}.nav-links{display:none}
+      .hero{padding-left:5%;padding-right:5%}
+      .hero-inner{grid-template-columns:1fr;gap:35px}
+      h1{letter-spacing:-2px}
+      section{padding:70px 5%}
+      .gallery{grid-template-columns:1fr 1fr}
+      .gallery img{height:300px}
+    }
+    @media(max-width:520px){
+      .gallery{grid-template-columns:1fr}
+      .gallery img{height:auto;max-height:520px}
+      .social{align-items:flex-start}
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="logo">RITIK ROY</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#photos">Photos</a>
+      <a href="#contact">Connect</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <div class="eyebrow">Welcome to my space</div>
+          <h1>Ritik<br><span>Roy.</span></h1>
+          <p class="tagline">Just me, my journey and a few moments worth remembering.</p>
+          <div class="buttons">
+            <a class="btn" href="#photos">View Photos</a>
+            <a class="btn alt" href="https://instagram.com/ritikroy_pvt" target="_blank" rel="noopener">Instagram ↗</a>
+          </div>
+        </div>
+        <div class="photo-wrap">
+          <img class="hero-photo" src="photo3.jpg" alt="Ritik Roy">
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-sub">A small corner of the internet, made just for me.</p>
+      <div class="about-card">
+        <p>Hey, I'm <strong>Ritik Roy</strong>. Welcome to my personal website. I'm learning how websites work and this is my first little project on the web. More things will be added here as the journey continues.</p>
+      </div>
+    </section>
+
+    <section id="photos">
+      <h2 class="section-title">My Photos</h2>
+      <p class="section-sub">A few favourite clicks.</p>
+      <div class="gallery">
+        <img src="photo1.jpg" alt="Ritik Roy photo 1">
+        <img src="photo2.jpg" alt="Ritik Roy photo 2">
+        <img src="photo3.jpg" alt="Ritik Roy photo 3">
+        <img src="photo4.jpg" alt="Ritik Roy photo 4">
+        <img src="photo5.jpg" alt="Ritik Roy photo 5">
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Let's Connect</h2>
+      <p class="section-sub">Find me on Instagram.</p>
+      <div class="social">
+        <div>
+          <strong>@ritikroy_pvt</strong><br>
+          <span style="color:#999">Instagram</span>
+        </div>
+        <a class="insta" href="https://instagram.com/ritikroy_pvt" target="_blank" rel="noopener">Open Instagram ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Ritik Roy · ritikroy.in</footer>
+</body>
+</html>
